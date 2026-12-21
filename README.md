@@ -19,7 +19,7 @@ A console-based Hospital Management System built in C++ to apply Programming Fun
 ## How to Run
 Open Command Prompt inside the project folder and run:
 
-##Team
+## Team
 - Usman Babar
 - Mian Noman Shahid
 
