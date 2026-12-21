@@ -1,4 +1,4 @@
-# Hospital-Management-System
+
 # Hospital Management System
 
 A console-based Hospital Management System built in C++ to apply Programming Fundamentals and OOP concepts.
