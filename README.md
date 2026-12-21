@@ -19,10 +19,12 @@ A console-based Hospital Management System built in C++ to apply Programming Fun
 ## How to Run
 Open Command Prompt inside the project folder and run:
 
+##Team
+- Usman Babar
+- Mian Noman Shahid
+
 ```
 g++ -std=c++11 *.cpp -o hospital
 hospital.exe
 ```
-##Team
-- Usman Babar
-- Mian Noman Shahid
+
