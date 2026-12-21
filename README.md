@@ -23,3 +23,6 @@ Open Command Prompt inside the project folder and run:
 g++ -std=c++11 *.cpp -o hospital
 hospital.exe
 ```
+##Team
+- Usman Babar
+- Mian Noman Shahid
